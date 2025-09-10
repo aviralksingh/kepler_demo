@@ -1,9 +1,7 @@
-from keplergl import KeplerGl
+import sys
 
-def main():
-    map_1 = KeplerGl()
-    map_1.save_to_html(file_name='first_map.html')
+from kepler_demo.cli import main as cli_main
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(cli_main())
